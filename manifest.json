@@ -1,0 +1,27 @@
+{
+  "browser_action": {
+    "default_icon": "icon-48.png",
+    "default_popup": "popup.html",
+    "default_title": "BISP PMT Score Calculator"
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "data_collection_permissions": {
+        "required": [
+          "none"
+        ]
+      },
+      "id": "bisp-pmt-calculator@schemesalert.pk",
+      "strict_min_version": "109.0"
+    }
+  },
+  "description": "Estimate a household PMT score for BISP 8171 guidance from income, family size, housing, land, employment and assets. Independent estimate only, not an official BISP score. No data collection.",
+  "homepage_url": "https://schemesalert.pk/check-pmt-score-bisp/",
+  "icons": {
+    "48": "icon-48.png",
+    "96": "icon-96.png"
+  },
+  "manifest_version": 2,
+  "name": "BISP PMT Score Calculator by SchemesAlert",
+  "version": "1.0"
+}
